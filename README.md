@@ -4,7 +4,7 @@ A browser extension (Chrome and Firefox) that colour-codes aircraft on [Flightra
 
 It also marks airports from your filters directly on the map, colour-coded by country.
 
-<img width="984" height="574" alt="Screenshot 2026-07-09 at 10 58 54" src="https://github.com/user-attachments/assets/9e262dc4-78fa-42ba-92c3-0a1a36179c17" />
+<img width="1092" height="798" alt="Screenshot 2026-09-13 at 17 58 16" src="https://github.com/user-attachments/assets/70c03b97-541d-4778-b238-ce4c432c6fb4" />
 <p align="center">
   <img width="318" height="506" alt="Screenshot 2026-07-09 at 10 56 08" src="https://github.com/user-attachments/assets/ea2d73f4-ccd5-4631-86f7-7882a32f9eb3" />
   <img width="312" height="264" alt="Screenshot 2026-07-09 at 10 56 22" src="https://github.com/user-attachments/assets/225cff05-e31f-4835-85ec-9a36ce4426c6" />
